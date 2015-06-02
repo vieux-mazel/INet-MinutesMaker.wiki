@@ -19,6 +19,7 @@ Point d'une séance
  * **Child** ~ hasMany Point  =>nullable() : suivi d'un point dans le temps
  * **Parent** ~ belongsTo Point =>nullable() : suivi d'un point dans le temps
  * **Seance** ~ belongsTo Seance  
+
 ## Projet (commission ou projet - passage 1234, ou autres)
  * Date
  * Edition (année) 
