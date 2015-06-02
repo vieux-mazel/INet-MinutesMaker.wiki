@@ -28,5 +28,6 @@ Point d'une séance
  * **Deadlines** ~ HasMany Deadlines : implémenté par la suite
  * **Projet** ~ belongsTo ProjetConainer : suivis des projets d'années en années
 
-
+## Projet_type (séance de maîtrise, projet, comission)
+Groupe de category 
 ... Upcoming 
